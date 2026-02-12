@@ -1,0 +1,193 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #c0392b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar .logo {
+    width: 120px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.nav-links li a:hover {
+    color: #f1c40f;
+}
+
+/* Hero avec image de fond */
+.hero {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 50px;
+    background-image: url('../IMAGES/fond-ra.png'); /* Ton image de fond */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    min-height: 80vh;
+    position: relative;
+}
+
+/* Overlay sombre pour texte lisible */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 0;
+}
+
+/* Texte hero au-dessus de l'overlay */
+.hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 50%;
+}
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.btn {
+    padding: 12px 25px;
+    background-color: #f1c40f;
+    color: #c0392b;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: #e67e22;
+}
+
+/* Section Menu */
+.menu-section {
+    padding: 50px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+.menu-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #c0392b;
+}
+.menu-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.menu-card {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+.menu-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.menu-card h3 {
+    font-size: 20px;
+    color: #c0392b;
+    margin-bottom: 10px;
+}
+.menu-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Section Contact */
+.contact-section {
+    padding: 50px;
+    background-color: #c0392b;
+    color: #fff;
+    text-align: center;
+}
+.contact-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.contact-section p {
+    margin-bottom: 30px;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+.contact-form textarea {
+    resize: none;
+    height: 100px;
+}
+.contact-form button {
+    padding: 12px 25px;
+    background-color: #f1c40f;
+    color: #c0392b;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.contact-form button:hover {
+    background-color: #e67e22;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .hero-text {
+        max-width: 100%;
+    }
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
